@@ -1,0 +1,10 @@
+<h1>Results for {{ query }}</h1>
+
+{% if res %}
+    <h3>{{ res.Title }}</h3>
+    <p>{{ res.Description }}</p>
+{% else %}
+    <p>Nothing found.</p>
+{% endif %}
+
+<a href="/">Back</a>

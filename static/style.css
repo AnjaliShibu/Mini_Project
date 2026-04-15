@@ -1,0 +1,45 @@
+header{
+    background-color: rgb(219, 245, 248);
+    color:black;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10pc;
+    box-shadow: 1px 1px 5px;
+}
+
+h1{
+    text-shadow: 1px 1px 1px;
+}
+
+.box1{
+    background-color: rgb(219, 245, 248);
+    color:black;   
+    padding: 20px;
+    text-align: center;
+    border-radius: 10pc;
+    box-shadow: 1px 1px 5px;
+}
+
+form{
+    background-color: rgb(219, 245, 248);
+    color:black;   
+    padding: 20px;
+    text-align: center;
+    border-radius: 10pc;
+    box-shadow: 1px 1px 5px;    
+}
+
+footer{
+    background-color: rgb(219, 245, 248);    
+    padding: 50px;
+    color: black;
+}
+
+
+
+
+
+
+
+
+
